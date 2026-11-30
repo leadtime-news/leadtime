@@ -491,6 +491,11 @@ a.gp-pic:hover img{opacity:.88}
 .ap-wrap-hdr{width:100%;box-sizing:border-box}
 .ap-wrap-hdr .ap-crumb{padding-bottom:.25rem}
 .ap-crumb span.ap-crumb-here{margin:0;color:var(--red)}
+/* Slim header with the full subscribe button: logo and button on top, menu underneath (November 2026) */
+.ap-bar{justify-content:space-between;row-gap:.75rem}
+.ap-bar .lt-nav{order:3;flex-basis:100%;justify-content:flex-start;column-gap:1.75rem;row-gap:.5rem;padding-top:.75rem;border-top:1px solid var(--rule)}
+@media(max-width:900px){.ap-bar .lt-nav{column-gap:1.1rem}}
+@media(max-width:760px){.ap-bar .lt-nav{column-gap:1rem;justify-content:center}}
 </style>
 </head>
 <body>
@@ -508,7 +513,7 @@ a.gp-pic:hover img{opacity:.88}
 <a href="/next">Next</a>
 <a href="/about">About</a>
 </nav>
-<a href="/newsletter" class="ap-subbtn">Subscribe</a>
+<a href="/newsletter" class="ap-subbtn">Subscribe To The Free Lead Time Newsletter</a>
 </header>
 <div class="ap-crumb"><a href="/home">Front page</a><span>/</span><span class="ap-crumb-here">For Grandparents</span></div>
 </div>
