@@ -196,6 +196,20 @@ SIGNUP_SOURCES = {
         'referring_site': 'https://leadtime.news/',
         'label': 'the Holiday Visit guide pop-up on a leadtime.news article',
     },
+    # Added December 2026: the holiday guide on kintrak.ca, in the Free guide
+    # section and in the pop-up that borrows it, until January 5.
+    'kintrak-holiday': {
+        'utm_source': 'kintrak.ca',
+        'utm_medium': 'kintrak-holiday-section',
+        'referring_site': 'https://kintrak.ca/',
+        'label': 'the Holiday Visit guide section on the Kintrak sales page (kintrak.ca)',
+    },
+    'kintrak-holiday-popup': {
+        'utm_source': 'kintrak.ca',
+        'utm_medium': 'kintrak-holiday-popup',
+        'referring_site': 'https://kintrak.ca/',
+        'label': 'the Holiday Visit guide pop-up on the Kintrak sales page (kintrak.ca)',
+    },
     'holiday-guide': {
         'utm_source': 'leadtime.news',
         'utm_medium': 'holiday-visit-guide',
@@ -469,6 +483,10 @@ def send_signup_notification(email, first_name, newsletter_optin,
             via = ' (via Holiday Visit guide)'
         elif source == 'holiday-popup':
             via = ' (via Holiday Visit guide pop-up)'
+        elif source == 'kintrak-holiday':
+            via = ' (via Holiday Visit guide on kintrak.ca)'
+        elif source == 'kintrak-holiday-popup':
+            via = ' (via Holiday Visit guide pop-up on kintrak.ca)'
         else:
             via = ''
         if ad:
