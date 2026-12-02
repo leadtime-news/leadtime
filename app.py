@@ -186,6 +186,14 @@ SIGNUP_SOURCES = {
         'referring_site': 'https://leadtime.news/newsletter',
         'label': 'the subscribe page (leadtime.news/newsletter), newsletter only, no guide',
     },
+    # Added December 2026: the Holiday Visit Walk-Through guide page,
+    # leadtime.news/holiday-visit-guide.
+    'holiday-guide': {
+        'utm_source': 'leadtime.news',
+        'utm_medium': 'holiday-visit-guide',
+        'referring_site': 'https://leadtime.news/holiday-visit-guide',
+        'label': 'the Holiday Visit Walk-Through guide page (leadtime.news/holiday-visit-guide)',
+    },
 }
 
 
@@ -449,6 +457,8 @@ def send_signup_notification(email, first_name, newsletter_optin,
             via = ' (via home page)'
         elif source == 'subscribe-page':
             via = ' (via subscribe page)'
+        elif source == 'holiday-guide':
+            via = ' (via Holiday Visit guide)'
         else:
             via = ''
         if ad:
@@ -700,6 +710,23 @@ def article_close_enough_to_worry():
     return send_from_directory('.', 'close-enough-to-worry-too-far-to-drop-by.html')
 
 
+@app.route('/articles/at-your-parents-home-for-the-holidays')
+def article_at_your_parents_home_for_the_holidays():
+    return send_from_directory('.', 'at-your-parents-home-for-the-holidays.html')
+
+
+# The Holiday Visit Walk-Through guide (December 2026): the signup page and
+# its thank-you page with both downloads.
+@app.route('/holiday-visit-guide')
+def holiday_visit_guide_page():
+    return send_from_directory('.', 'holiday-visit-guide.html')
+
+
+@app.route('/holiday-visit-guide-ready')
+def holiday_visit_guide_ready_page():
+    return send_from_directory('.', 'holiday-visit-guide-ready.html')
+
+
 # Section pages (November 2026). Each lists the articles in one section of
 # the front page's menu.
 @app.route('/where-we-dwell')
@@ -840,6 +867,18 @@ SITEMAP_XML = """<?xml version="1.0" encoding="UTF-8"?>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://leadtime.news/articles/at-your-parents-home-for-the-holidays</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://leadtime.news/holiday-visit-guide</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://leadtime.news/recipes/family-favourite-apple-crisp</loc>
