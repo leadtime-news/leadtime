@@ -283,6 +283,9 @@ a{color:var(--red);text-decoration:none}
 .ap-bar .lt-nav{order:3;flex-basis:100%;justify-content:flex-start;column-gap:1.75rem;row-gap:.5rem;padding-top:.75rem;border-top:1px solid var(--rule)}
 @media(max-width:900px){.ap-bar .lt-nav{column-gap:1.1rem}}
 @media(max-width:760px){.ap-bar .lt-nav{column-gap:1rem;justify-content:center}}
+/* Holiday guide card in the side column (December 2026, until January 5) */
+.ap-hv-card{border-top:4px solid var(--red)}
+.ap-card h2.ap-guide-h{font-size:20px}
 </style>
 </head>
 <body>
@@ -429,6 +432,13 @@ a{color:var(--red);text-decoration:none}
 <a href="/articles/what-a-family-needs-to-know-if-someone-steps-in"><small>Logistics</small>Under One Roof: Where a Home Keeps Its&nbsp;Answers</a>
 <a href="/articles/why-downsizing-gets-it-wrong"><small>Next</small>The Word Worth Retiring: Why Downsizing Gets It&nbsp;Wrong</a>
 <a href="/articles/when-the-house-stops-fitting"><small>Where We Dwell</small>When the House Stops&nbsp;Fitting</a>
+</div>
+
+<div class="ap-card ap-hv-card">
+<div class="ap-label">Free holiday guide</div>
+<h2 class="ap-guide-h">The Holiday Visit<br><span style="white-space:nowrap">Walk&#8209;Through</span></h2>
+<p>What&rsquo;s worth noticing, and possibly fixing, in a parent&rsquo;s home while you&rsquo;re&nbsp;there.</p>
+<a class="ap-card-btn" href="/holiday-visit-guide">Get the free holiday guide</a>
 </div>
 
 <div class="ap-card ap-card-soft">
@@ -623,10 +633,10 @@ Lead Time<span class="lp-footer-brand-rule"></span>
 <div class="lt-pop-card">
 <button type="button" class="lt-pop-x" id="lt-gpop-x" aria-label="Close">&times;</button>
 <div id="lt-gpop-body">
-<p class="lt-pop-lead">Whether you are thinking about your own home, or helping your parents with theirs, here&rsquo;s a free guide to&nbsp;help.</p>
-<div class="lt-pop-label">Free guide</div>
-<h2 class="lt-pop-h" id="lt-gpop-h">The Aging-in-Place Home Walk&#8209;Through&nbsp;Guide</h2>
-<p class="lt-pop-intro">A structured set of questions to help you notice what often goes unnoticed: whether a home could support independent living. Use it in your own home, walk through a parent&rsquo;s home together, or bring it along to one you&rsquo;re&nbsp;considering.</p>
+<p class="lt-pop-lead">Heading to a parent&rsquo;s home for the holidays? Here&rsquo;s a free guide for the&nbsp;visit.</p>
+<div class="lt-pop-label">Free holiday guide</div>
+<h2 class="lt-pop-h" id="lt-gpop-h">The Holiday Visit Walk&#8209;Through</h2>
+<p class="lt-pop-intro">What&rsquo;s worth noticing, and possibly fixing, in a parent&rsquo;s home while you&rsquo;re there. In a version to print and a version to fill in on a phone or&nbsp;computer.</p>
 <form id="lt-gpop-form" novalidate>
 <div class="lt-field">
 <label for="lt-gpop-email">Email address <span class="req">*</span></label>
@@ -639,10 +649,10 @@ Lead Time<span class="lp-footer-brand-rule"></span>
 </div>
 <div class="lt-optin">
 <input type="checkbox" name="newsletter_optin" id="lt-gpop-optin" value="yes">
-<label for="lt-gpop-optin"><span class="lead">Add me to Lead Time, the free weekly newsletter about planning ahead for aging in place.</span> It's quicker to read than your coffee is to finish. Leave whenever you like, with no&nbsp;hard&nbsp;feelings.</label>
+<label for="lt-gpop-optin"><span class="lead">Add me to Lead Time, the free weekly newsletter for the season you&rsquo;re in, and the ones ahead.</span> It's quicker to read than your coffee is to finish. Leave whenever you like, with no&nbsp;hard&nbsp;feelings.</label>
 </div>
 <div class="lt-hp" aria-hidden="true"><input type="text" name="honeypot" tabindex="-1" value="" autocomplete="off"></div>
-<input type="hidden" name="signup_source" value="site-popup">
+<input type="hidden" name="signup_source" value="holiday-popup">
 <input type="hidden" name="signup_page" value="">
 <input type="hidden" name="ad_source" value="">
 <input type="hidden" name="ad_medium" value="">
@@ -653,15 +663,15 @@ Lead Time<span class="lp-footer-brand-rule"></span>
 </form>
 </div>
 <div class="lt-pop-done" id="lt-gpop-done" aria-live="polite">
-<div class="lt-pop-label">Free guide</div>
+<div class="lt-pop-label">Free holiday guide</div>
 <h2 class="lt-pop-h">Thank you. Your guide is ready.</h2>
-<p>Your walk-through guide is waiting on the next page.</p>
-<a class="lt-btn" href="/lead-time-walkthrough-ready" target="_blank" rel="noopener">Open your guide</a>
+<p>Your holiday visit guide is waiting on the next page.</p>
+<a class="lt-btn" href="/holiday-visit-guide-ready" target="_blank" rel="noopener">Open your guide</a>
 </div>
 </div>
 </div>
 <div class="lt-bar" id="lt-gbar" aria-live="polite">
-<div class="lt-bar-text"><b>Free guide</b> for your home, or your parents&rsquo;&nbsp;home</div>
+<div class="lt-bar-text"><b>Free holiday guide</b> for a visit to a parent&rsquo;s&nbsp;home</div>
 <button type="button" class="lt-bar-go" id="lt-gbar-go">Take a look</button>
 <button type="button" class="lt-bar-x" id="lt-gbar-x" aria-label="No thanks">&times;</button>
 </div>
@@ -669,7 +679,7 @@ Lead Time<span class="lp-footer-brand-rule"></span>
 <script>
 (function () {
   try {
-    var DONE_KEY = 'lt-guide-offer-done';
+    var DONE_KEY = 'lt-holiday-offer-done';
     var WAIT_COMPUTER = 5000;   // on the page this long before it can open
     var WAIT_TOUCH = 8000;      // phones and tablets: when the bar rises
     var SIGNUP_ADDRESS = '/subscribe';

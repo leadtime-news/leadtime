@@ -188,6 +188,14 @@ SIGNUP_SOURCES = {
     },
     # Added December 2026: the Holiday Visit Walk-Through guide page,
     # leadtime.news/holiday-visit-guide.
+    # Added December 2026: the holiday guide pop-up that replaces the
+    # walk-through guide pop-up on the article pages until January 5.
+    'holiday-popup': {
+        'utm_source': 'leadtime.news',
+        'utm_medium': 'holiday-guide-popup',
+        'referring_site': 'https://leadtime.news/',
+        'label': 'the Holiday Visit guide pop-up on a leadtime.news article',
+    },
     'holiday-guide': {
         'utm_source': 'leadtime.news',
         'utm_medium': 'holiday-visit-guide',
@@ -459,6 +467,8 @@ def send_signup_notification(email, first_name, newsletter_optin,
             via = ' (via subscribe page)'
         elif source == 'holiday-guide':
             via = ' (via Holiday Visit guide)'
+        elif source == 'holiday-popup':
+            via = ' (via Holiday Visit guide pop-up)'
         else:
             via = ''
         if ad:
@@ -1257,7 +1267,7 @@ def handle_subscribe():
     ad = read_ad_labels(data)
 
     # The page a pop-up signup came from (October 2026). Blank otherwise.
-    page = clean_page_path(data.get('signup_page')) if source == 'site-popup' else ''
+    page = clean_page_path(data.get('signup_page')) if source in ('site-popup', 'holiday-popup') else ''
 
     # Honeypot check: if a bot filled this hidden field, silently fake success.
     # Real humans never see or fill this field. No notification is sent for bots.
