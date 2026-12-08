@@ -292,6 +292,32 @@ a{color:var(--red);text-decoration:none}
 .ap-grid .lt-article h1{font-size:30px}
 .ap-grid .lt-deck{font-size:18px}
 }
+
+/* Kintrak placements (December 2026): top strip, side card, in-article box */
+.kt-strip{background:#1a1a1a;color:#f2f0e8;font-family:'Inter',sans-serif;font-size:14px;line-height:1.4}
+.kt-strip-in{max-width:1200px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;text-align:center}
+.kt-strip b{color:#fff;font-weight:700;letter-spacing:.02em}
+.kt-strip .kt-short{display:none}
+.kt-strip .kt-btn-p{display:none}
+@media (max-width:700px){.kt-strip .kt-btn-p{display:inline}}
+.kt-strip a.kt-strip-btn{background:#a8323f;color:#fff;font-weight:600;font-size:13px;padding:6px 14px;border-radius:3px;text-decoration:none;white-space:nowrap}
+.kt-strip a.kt-strip-btn:hover{background:#8a2833;color:#fff}
+@media (max-width:700px){.kt-strip .kt-long{display:none}.kt-strip .kt-short{display:inline}.kt-strip-in{gap:10px;padding:8px 12px;font-size:13px;flex-wrap:nowrap}.kt-strip a.kt-strip-btn{padding:5px 10px;font-size:12.5px}.kt-strip .kt-btn-long{display:none}}
+@media (max-width:400px){.kt-strip-in{font-size:12px;gap:8px;padding:8px 10px}.kt-strip a.kt-strip-btn{font-size:12px;padding:5px 9px}}
+.kt-side{background:#1a1a1a;color:#f2f0e8;padding:1.5rem 1.5rem 1.4rem;border-top:4px solid #a8323f}
+.kt-side .kt-lab{font-family:'Inter',sans-serif;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#e7a3ab}
+.kt-side h2{font-family:'Source Serif Pro',Georgia,serif;font-size:22px;font-weight:600;line-height:1.25;margin:.5rem 0 .6rem;color:#fff}
+.kt-side p{font-family:'Source Serif Pro',Georgia,serif;font-size:16px;line-height:1.55;color:#e4e0d4;margin:0 0 .8rem}
+.kt-side p.kt-note{font-family:'Inter',sans-serif;font-size:13px;line-height:1.5;color:#c9c4b6}
+.kt-side a.kt-side-btn{display:block;text-align:center;background:#a8323f;color:#fff;font-family:'Inter',sans-serif;font-size:15px;font-weight:600;padding:12px 16px;border-radius:3px;text-decoration:none;margin-top:.4rem}
+.kt-side a.kt-side-btn:hover{background:#8a2833;color:#fff}
+.kt-side a.kt-side-vid{display:block;margin-top:.8rem;font-family:'Inter',sans-serif;font-size:14px;font-weight:600;color:#f2f0e8;text-decoration:none}
+.kt-side a.kt-side-vid:hover{color:#e7a3ab}
+.kt-inline{margin:1.8rem 0;padding:1.2rem 1.4rem;background:#fff;border:1px solid #1a1a1a;border-left:5px solid #a8323f}
+.kt-inline .kt-lab{font-family:'Inter',sans-serif;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#a8323f;margin-bottom:.4rem}
+.kt-inline p{margin:0 0 .6rem!important}
+.kt-inline a.kt-inline-link{font-family:'Inter',sans-serif;font-size:15px;font-weight:600;color:#a8323f;text-decoration:none}
+.kt-inline a.kt-inline-link:hover{text-decoration:underline}
 </style>
 <style>
 /* Four menu items (October 2026): a little tighter on small phones only */
@@ -315,6 +341,7 @@ a{color:var(--red);text-decoration:none}
 </style>
 </head>
 <body>
+<div class="kt-strip"><div class="kt-strip-in"><span class="kt-long"><b>Kintrak</b>&nbsp; The family readiness organizer, so the people closest to you know what to&nbsp;do.</span><span class="kt-short"><b>Kintrak</b>&nbsp; So your family knows what to&nbsp;do.</span><a class="kt-strip-btn" href="https://kintrak.ca/?utm_source=leadtime&amp;utm_medium=top-strip&amp;utm_campaign=what-a-family-needs-to-know-if-someone-steps-in-v4" target="_blank" rel="noopener noreferrer"><span class="kt-btn-long">Have a p</span><span class="kt-btn-p">P</span>eek inside</a></div></div>
 
 <!-- Slim header (article layout, November 2026) -->
 <div class="ap-wrap">
@@ -359,6 +386,12 @@ a{color:var(--red);text-decoration:none}
 <h2>The difficulty is where the answers are kept</h2>
 
 <p>They are spread across papers in a drawer, notes in a smartphone, a filing cabinet, and one person&rsquo;s memory. In most homes, memory does most of the work.</p>
+
+<aside class="kt-inline">
+<div class="kt-lab">Kintrak</div>
+<p>Kintrak gathers the answers a family would need in one place: the first calls to make, how the home works, health basics, pet care and where the important paperwork is&nbsp;kept.</p>
+<a class="kt-inline-link" href="https://kintrak.ca/?utm_source=leadtime&amp;utm_medium=in-article&amp;utm_campaign=what-a-family-needs-to-know-if-someone-steps-in-v4" target="_blank" rel="noopener noreferrer">Have a peek inside Kintrak &rarr;</a>
+</aside>
 
 <p>That arrangement holds up for years, and there is nothing wrong with it. A person who runs a home does not look anything up. They know that the tap in the back bathroom takes a while to run hot, that the company on the business card in the kitchen drawer is the one that came about the roof, and that the recycling goes out every week rather than every other week. None of it was ever written down, because none of it ever needed to be.</p>
 
@@ -451,6 +484,15 @@ a{color:var(--red);text-decoration:none}
 <h2 class="ap-guide-h">The Holiday Visit<br><span style="white-space:nowrap">Walk&#8209;Through</span></h2>
 <p>What&rsquo;s worth noticing, and possibly fixing, in a senior parent&rsquo;s home while you&rsquo;re&nbsp;there.</p>
 <a class="ap-card-btn" href="/holiday-visit-guide">Get the free holiday guide</a>
+</div>
+
+<div class="kt-side">
+<div class="kt-lab">Kintrak</div>
+<h2>So the people closest to you know what to&nbsp;do</h2>
+<p>A fillable, printable organizer for the first calls to make, how the home works, health basics, pet care and where the important paperwork is&nbsp;kept.</p>
+<p class="kt-note">Every order includes two copies, each personalized with any name you&nbsp;choose.</p>
+<a class="kt-side-btn" href="https://kintrak.ca/?utm_source=leadtime&amp;utm_medium=side-card&amp;utm_campaign=what-a-family-needs-to-know-if-someone-steps-in-v4" target="_blank" rel="noopener noreferrer">Have a peek inside Kintrak</a>
+<a class="kt-side-vid" href="https://youtu.be/GhviwFioSLo" target="_blank" rel="noopener noreferrer">Watch the short video walkthrough &rarr;</a>
 </div>
 
 <div class="ap-list">
