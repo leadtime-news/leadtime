@@ -294,6 +294,12 @@ a{color:var(--red);text-decoration:none}
 }
 
 /* kt-eyebrow-align */ .lt-article .lt-eyebrow{line-height:1!important;padding-top:1px}
+/* Holiday gift bow on the Kintrak card (December 2026, remove after the holidays) */
+.kt-side{position:relative}
+.kt-bow{position:absolute;top:-30px;left:50%;transform:translateX(-50%);width:84px;line-height:0;pointer-events:none}
+.kt-bow svg{width:100%;height:auto;display:block}
+.kt-side.kt-gift-on{border-top-width:8px;padding-top:2.1rem}
+.kt-side p.kt-gift{font-family:'Source Serif Pro',Georgia,serif;font-style:italic;font-size:18px;line-height:1.3;color:#f2c9cf;margin:0 0 .7rem}
 /* Kintrak placements (December 2026): top strip, side card, in-article box */
 .kt-strip{background:#1a1a1a;color:#f2f0e8;font-family:'Inter',sans-serif;font-size:14px;line-height:1.4}
 .kt-strip-in{max-width:1200px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;text-align:center}
@@ -480,10 +486,12 @@ a{color:var(--red);text-decoration:none}
 </article>
 
 <aside class="ap-side">
-<div class="kt-side">
+<div class="kt-side kt-gift-on">
+<div class="kt-bow" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 84"><path d="M55 40 L38 80 L47 75 L53 83 L64 44 Z" fill="#8E2A36"/><path d="M65 40 L82 80 L73 75 L67 83 L56 44 Z" fill="#A8323F"/><path d="M60 36 C44 8 10 4 8 26 C6 46 38 48 60 36 Z" fill="#A8323F"/><path d="M60 36 C76 8 110 4 112 26 C114 46 82 48 60 36 Z" fill="#A8323F"/><path d="M58 35 C46 18 24 16 22 28 C21 38 40 40 58 35 Z" fill="#8E2A36"/><path d="M62 35 C74 18 96 16 98 28 C99 38 80 40 62 35 Z" fill="#8E2A36"/><rect x="51" y="25" width="18" height="21" rx="6" fill="#B8414E"/></svg></div>
 <div class="kt-lab">Kintrak</div>
 <h2>So the people closest to you know what to&nbsp;do</h2>
 <p>A fillable, printable organizer that keeps daily life running when someone needs to step in to help at short&nbsp;notice.</p>
+<p class="kt-gift">Makes a great&nbsp;gift.</p>
 <p class="kt-note">Every order includes a copy for two individual people, each personalized with the name you&nbsp;choose.</p>
 <a class="kt-side-btn" href="https://kintrak.ca/?utm_source=leadtime&amp;utm_medium=side-card&amp;utm_campaign=what-a-family-needs-to-know-if-someone-steps-in-v4" target="_blank" rel="noopener noreferrer">Have a peek inside Kintrak</a>
 <a class="kt-side-vid" href="https://youtu.be/GhviwFioSLo" target="_blank" rel="noopener noreferrer">Watch the video to see how Kintrak works &rarr;</a>
