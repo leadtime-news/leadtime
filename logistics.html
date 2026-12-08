@@ -151,6 +151,16 @@ a{color:var(--red);text-decoration:none}
 .ap-wrap .lt-card:hover h2{color:var(--red)}
 .ap-wrap .lt-seeall,.ap-wrap .lt-empty{grid-column:1/-1;text-align:left}
 
+.kt-hero-wrap{display:flex;align-items:center;gap:2.5rem}
+.kt-hero-wrap .kt-hero-text{flex:1 1 auto;min-width:0}
+.kt-side.kt-compact{flex:0 0 340px;padding:1.2rem 1.4rem 1.3rem}
+.kt-side.kt-compact h2{font-size:20px;margin:.35rem 0 .45rem}
+.kt-side.kt-compact p{font-size:15px;line-height:1.5;margin-bottom:.6rem}
+.lt-index-hero .kt-side p{font-style:normal;color:#e4e0d4;font-size:15px;max-width:none;margin:0 0 .6rem}
+@media (max-width:900px){.kt-hero-wrap{flex-direction:column;align-items:stretch;gap:1.5rem}.kt-side.kt-compact{flex:none}}
+.ap-main > .lt-index-hero{padding:0 0 1.75rem!important;border-bottom:0!important}
+.ap-main > .lt-index-hero .lt-index-eyebrow{line-height:1!important;margin-bottom:1.1rem!important}
+.ap-main > .lt-index-hero h1:first-child{line-height:1!important;margin-top:-6px!important}
 /* Kintrak placements (December 2026): top strip, side card, in-article box */
 .kt-strip{background:#1a1a1a;color:#f2f0e8;font-family:'Inter',sans-serif;font-size:14px;line-height:1.4}
 .kt-strip-in{max-width:1200px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;text-align:center}
@@ -269,14 +279,13 @@ a{color:var(--red);text-decoration:none}
 </header>
 <div class="ap-crumb"><a href="/home">Front page</a><span>/</span><a class="ap-crumb-sec" href="/logistics">Logistics</a></div>
 
+<div class="ap-grid">
+<div class="ap-main">
 <section class="lt-index-hero">
 <div class="lt-index-eyebrow">Section</div>
 <h1>Logistics</h1>
 <p>Everything one person knows that nobody else has written&nbsp;down.</p>
 </section>
-
-<div class="ap-grid">
-<div class="ap-main">
 <section class="lt-list">
 <div class="lt-list-inner">
 <a class="lt-card lt-card-lead" href="/articles/what-a-family-needs-to-know-if-someone-steps-in">
@@ -291,20 +300,19 @@ a{color:var(--red);text-decoration:none}
 </section>
 </div>
 <aside class="ap-side">
+<div class="kt-side">
+<div class="kt-lab">Kintrak</div>
+<h2>So the people closest to you know what to&nbsp;do</h2>
+<p>A fillable, printable organizer for the first calls to make, how the home works, health basics, pet care and where the important paperwork is&nbsp;kept.</p>
+<a class="kt-side-btn" href="https://kintrak.ca/?utm_source=leadtime&amp;utm_medium=side-card&amp;utm_campaign=logistics" target="_blank" rel="noopener noreferrer">Have a peek inside Kintrak</a>
+<a class="kt-side-vid" href="https://youtu.be/GhviwFioSLo" target="_blank" rel="noopener noreferrer">Watch the short video walkthrough &rarr;</a>
+</div>
+
 <div class="ap-card ap-hv-card">
 <div class="ap-label">Free holiday guide</div>
 <h2 class="ap-guide-h">The Holiday Visit<br><span style="white-space:nowrap">Walk&#8209;Through</span></h2>
 <p>What&rsquo;s worth noticing, and possibly fixing, in a senior parent&rsquo;s home while you&rsquo;re&nbsp;there.</p>
 <a class="ap-card-btn" href="/holiday-visit-guide">Get the free holiday guide</a>
-</div>
-
-<div class="kt-side">
-<div class="kt-lab">Kintrak</div>
-<h2>So the people closest to you know what to&nbsp;do</h2>
-<p>A fillable, printable organizer for the first calls to make, how the home works, health basics, pet care and where the important paperwork is&nbsp;kept.</p>
-<p class="kt-note">Every order includes two copies, each personalized with any name you&nbsp;choose.</p>
-<a class="kt-side-btn" href="https://kintrak.ca/?utm_source=leadtime&amp;utm_medium=side-card&amp;utm_campaign=logistics" target="_blank" rel="noopener noreferrer">Have a peek inside Kintrak</a>
-<a class="kt-side-vid" href="https://youtu.be/GhviwFioSLo" target="_blank" rel="noopener noreferrer">Watch the short video walkthrough &rarr;</a>
 </div>
 
 <div class="ap-list">
