@@ -743,6 +743,11 @@ def article_at_your_parents_home_for_the_holidays():
     return send_from_directory('.', 'at-your-parents-home-for-the-holidays.html')
 
 
+@app.route('/articles/planes-trains-automobiles-and-cyber-outages')
+def article_planes_trains_automobiles_and_cyber_outages():
+    return send_from_directory('.', 'planes-trains-automobiles-and-cyber-outages.html')
+
+
 # The Holiday Visit Walk-Through guide (December 2026): the signup page and
 # its thank-you page with both downloads.
 @app.route('/holiday-visit-guide')
@@ -899,6 +904,12 @@ SITEMAP_XML = """<?xml version="1.0" encoding="UTF-8"?>
   <url>
     <loc>https://leadtime.news/articles/at-your-parents-home-for-the-holidays</loc>
     <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://leadtime.news/articles/planes-trains-automobiles-and-cyber-outages</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
