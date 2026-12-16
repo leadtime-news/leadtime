@@ -463,6 +463,35 @@ a.gp-pic:hover img{opacity:.88}
 .gp-close-h{font-family:'Source Serif Pro',Georgia,serif;font-size:26px;font-weight:600;color:var(--ink);line-height:1.25;margin:0 0 1.25rem;text-wrap:balance}
 .lt-cta-inner p.gp-kt{border-top:1px solid var(--rule);padding-top:2rem;margin-top:2.5rem}
 .lt-cta-inner p.gp-kt-link{margin-top:-.25rem}
+/* No Batteries Required banners and scrolling bar (December 2026) */
+.nb-banner{display:flex;align-items:center;gap:1.5rem;max-width:940px;margin:0 auto 2.25rem;padding:1.4rem 1.6rem;background:var(--ink);color:var(--cream);border-radius:10px;border-left:6px solid var(--red);box-shadow:0 8px 24px rgba(0,0,0,.12);text-decoration:none;transition:transform .2s,box-shadow .2s}
+.nb-banner:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.18);color:var(--cream)}
+.nb-pics{display:flex;flex:none}
+.nb-pics img{width:74px;height:74px;border-radius:50%;object-fit:contain;background:#fff;border:3px solid var(--cream);margin-left:-14px}
+.nb-pics img:first-child{margin-left:0}
+.nb-txt{flex:1;display:flex;flex-direction:column;min-width:0}
+.nb-lab{font-family:'Inter',sans-serif;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#e7a3ab;margin-bottom:.25rem}
+.nb-h{font-family:'Source Serif Pro',Georgia,serif;font-size:26px;font-weight:600;color:#fff;line-height:1.2}
+.nb-p{font-family:'Source Serif Pro',Georgia,serif;font-size:17px;color:#e4e0d4;line-height:1.45;margin-top:.2rem}
+.nb-btn{flex:none;font-family:'Inter',sans-serif;font-size:15px;font-weight:600;color:#fff;background:var(--red);padding:12px 20px;border-radius:4px;white-space:nowrap}
+.nb-banner:hover .nb-btn{background:var(--red-dark)}
+#nb-bottom{margin:3rem auto 1rem}
+.nb-bar{position:fixed;left:0;right:0;top:0;z-index:900;display:flex;align-items:center;justify-content:center;gap:14px;padding:10px 48px 10px 16px;background:var(--red);color:#fff;font-family:'Inter',sans-serif;font-size:15px;box-shadow:0 4px 14px rgba(0,0,0,.18);transform:translateY(-110%);transition:transform .3s ease}
+.nb-bar.show{transform:none}
+.nb-bar b{font-weight:700}
+.nb-bar a.nb-bar-go{background:#fff;color:var(--red);font-weight:600;font-size:14px;padding:6px 14px;border-radius:3px;white-space:nowrap}
+.nb-bar a.nb-bar-go:hover{background:var(--cream);color:var(--red-dark)}
+.nb-bar-x{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:34px;height:34px;border:0;background:none;color:#fff;font-size:24px;line-height:1;cursor:pointer}
+@media(max-width:720px){
+.nb-banner{flex-wrap:wrap;gap:1rem;padding:1.25rem}
+.nb-pics img{width:60px;height:60px}
+.nb-txt{flex-basis:calc(100% - 200px)}
+.nb-h{font-size:22px}
+.nb-btn{flex-basis:100%;text-align:center}
+.nb-bar{font-size:13.5px;gap:10px;padding:8px 42px 8px 12px}
+.nb-bar .nb-bar-long{display:none}
+}
+@media print{.nb-bar,.nb-banner{display:none!important}}
 .gp-more{text-align:center;font-family:'Inter',sans-serif;font-size:15px;font-weight:600;margin:3rem auto 1rem;max-width:680px}
 .gp-more a{color:var(--red)}
 .gp-ph{background:#fff6c9;padding:0 .25em;border-radius:2px}
@@ -560,6 +589,12 @@ a.gp-pic:hover img{opacity:.88}
 <div class="lt-article-inner">
 
 <div class="lt-body">
+<a class="nb-banner" id="nb-top" href="/no-batteries-required">
+<span class="nb-pics" aria-hidden="true"><img src="/gp-gingerbread-house.jpg" alt=""><img src="/gp-star-diner-restaurant.jpg" alt=""><img src="/gp-polly-pocket-pony.jpg" alt=""></span>
+<span class="nb-txt"><span class="nb-lab">Also for grandparents</span><span class="nb-h">No Batteries Required</span><span class="nb-p">Toys, games and crafts that run on imagination.</span></span>
+<span class="nb-btn">Take a look &rarr;</span>
+</a>
+
 <p class="gp-disclose">These are suggestions to get you inspired, not a complete list, and should not be taken as my endorsement of any product. When you make a purchase from one of my links, I am paid a small commission. It won&rsquo;t make me wealthy, but it will help support the continued publication of my website and newsletters. As an Amazon Associate I earn from qualifying&nbsp;purchases.</p>
 
 <p>Parents arrive with a diaper bag, a change of clothes and a favourite stuffy. Everything else is up to you. A few things kept at your house mean nobody has to pack the high chair or remember the night light, and the children walk in to find their things exactly where they left&nbsp;them.</p>
@@ -618,7 +653,11 @@ a.gp-pic:hover img{opacity:.88}
 </ul>
 </div>
 
-<p class="gp-more"><a href="/no-batteries-required">More for grandparents: toys and games with no batteries required &rarr;</a></p>
+<a class="nb-banner" id="nb-bottom" href="/no-batteries-required">
+<span class="nb-pics" aria-hidden="true"><img src="/gp-gingerbread-house.jpg" alt=""><img src="/gp-star-diner-restaurant.jpg" alt=""><img src="/gp-polly-pocket-pony.jpg" alt=""></span>
+<span class="nb-txt"><span class="nb-lab">Also for grandparents</span><span class="nb-h">No Batteries Required</span><span class="nb-p">Toys, games and crafts that run on imagination.</span></span>
+<span class="nb-btn">Take a look &rarr;</span>
+</a>
 
 </div>
 </article>
@@ -974,5 +1013,18 @@ Lead Time<span class="lp-footer-brand-rule"></span>
 })();
 </script>
 
+<!-- No Batteries Required bar: slides down from the top once the top banner has scrolled away, and steps aside while the bottom banner is in view -->
+<div class="nb-bar" id="nb-bar" aria-live="polite"><span><b>No Batteries Required</b><span class="nb-bar-long">&nbsp; toys, games and crafts that run on imagination</span></span><a class="nb-bar-go" href="/no-batteries-required">Take a look</a><button type="button" class="nb-bar-x" id="nb-bar-x" aria-label="Close">&times;</button></div>
+<script>
+(function(){try{
+  var bar=document.getElementById('nb-bar'),top=document.getElementById('nb-top'),bot=document.getElementById('nb-bottom'),closed=false;
+  if(!bar||!top||!('IntersectionObserver' in window))return;
+  var topSeen=true,botSeen=false;
+  function upd(){ if(closed){bar.classList.remove('show');return;} if(!topSeen&&!botSeen){bar.classList.add('show');}else{bar.classList.remove('show');} }
+  new IntersectionObserver(function(e){topSeen=e[0].isIntersecting||e[0].boundingClientRect.top>0;upd();}).observe(top);
+  if(bot)new IntersectionObserver(function(e){botSeen=e[0].isIntersecting||e[0].boundingClientRect.top<0;upd();}).observe(bot);
+  document.getElementById('nb-bar-x').addEventListener('click',function(){closed=true;upd();});
+}catch(e){}})();
+</script>
 </body>
 </html>
