@@ -809,6 +809,14 @@ def grandparents_page():
     return send_from_directory('.', 'grandparents.html')
 
 
+# The No Batteries Required gift guide (December 2026): toys and games that
+# need no batteries, with Amazon links. Its photos are gp-*.jpg files too.
+@app.route('/no-batteries-required')
+@app.route('/no-batteries-required.html')
+def no_batteries_required_page():
+    return send_from_directory('.', 'no-batteries-required.html')
+
+
 # Serve the sitemap so search engines can discover every page.
 # Built inline as an explicit XML response (rather than served as a static
 # file) because some automated crawlers reject the static-file response even
@@ -928,6 +936,12 @@ SITEMAP_XML = """<?xml version="1.0" encoding="UTF-8"?>
   <url>
     <loc>https://leadtime.news/grandparents</loc>
     <lastmod>2026-10-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://leadtime.news/no-batteries-required</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
